@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Logs & temp
+*.log
+*.tmp
+*.cache
+
+# PHP environment / secrets
+.env
+config.local.php
+
+# IDE / editor config
+.claude/
+.vscode/
+.idea/

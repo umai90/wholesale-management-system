@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — WHOLESALER</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .top-bar {
+            background: #007bff;
+            color: #fff;
+            text-align: right;
+            padding: 8px 40px;
+            font-size: 13px;
+        }
+        nav {
+            background: #fff;
+            padding: 16px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 1px 4px rgba(0,0,0,.08);
+        }
+        .logo { font-size: 1.3rem; font-weight: 900; color: #1e293b; letter-spacing: 1px; text-decoration: none; }
+        nav a { color: #374151; text-decoration: none; font-weight: 600; font-size: 14px; margin-left: 24px; transition: color .2s; }
+        nav a:hover, nav a.active { color: #007bff; }
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 48px 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 44px 40px;
+            width: 100%;
+            max-width: 580px;
+            box-shadow: 0 4px 20px rgba(0,0,0,.08);
+        }
+        .card h2 {
+            font-size: 24px;
+            font-weight: 800;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+        .card p {
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 28px;
+        }
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 6px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 11px 14px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #1e293b;
+            outline: none;
+            transition: border-color .2s;
+            margin-bottom: 18px;
+            font-family: inherit;
+        }
+        input:focus, textarea:focus { border-color: #3b82f6; }
+        textarea { resize: vertical; min-height: 110px; }
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #1d4ed8;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background .2s;
+        }
+        button:hover { background: #1e40af; }
+        .back-link { display: block; text-align: center; margin-top: 18px; font-size: 13px; }
+        .back-link a { color: #3b82f6; text-decoration: none; font-weight: 600; }
+        footer { background: #1e293b; color: #94a3b8; text-align: center; padding: 18px 20px; font-size: 13px; }
+        footer a { color: #60a5fa; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <strong style="margin-right:8px">Address:</strong>SWF New York 185669
+        <strong style="margin:0 8px 0 20px">Contact No:</strong>****
+    </div>
+
+    <nav>
+        <a href="home.html" class="logo">WHOLESALER</a>
+        <div>
+            <a href="home.html">Home</a>
+            <a href="products.php">Products</a>
+            <a href="view_order.php">Track Order</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="admin_login.html">Admin</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="card">
+            <h2>Contact Us</h2>
+            <p>Fill out the form below and we'll get back to you shortly.</p>
+            <form action="mailto:umair61319090@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="Enter subject">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Your message"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="back-link"><a href="home.html">← Back to Store</a></div>
+        </div>
+    </main>
+
+    <footer>&copy; 2024 WHOLESALER. All rights reserved.</footer>
+
+</body>
+</html>

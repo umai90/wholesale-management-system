@@ -1,0 +1,16 @@
+{
+  "name": "dbms",
+  "version": "1.0.0",
+  "description": "WHOLESALER — PHP/MySQL wholesale e-commerce project",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css",
+    "watch": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "keywords": [],
+  "author": "Umair Ali",
+  "license": "ISC"
+}

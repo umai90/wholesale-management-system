@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global ─────────────────────────────────── */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #1e293b;
+}
+
+/* ── Hero buttons ───────────────────────────── */
+.btn-container {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.order-btn {
+    background-color: #3b82f6;
+    transition: background-color 0.2s;
+}
+.order-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* ── Products section ───────────────────────── */
+.products-btn-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.products-card-section {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+/* ── Product cards ──────────────────────────── */
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card .card-label {
+    padding: 12px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    background: #fff;
+    border-top: 1px solid #f1f5f9;
+}
+
+/* ── View / action buttons ──────────────────── */
+.view {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 22px;
+    background-color: #1e293b;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: background-color 0.2s;
+}
+
+.view:hover {
+    background-color: #3b82f6;
+    color: #fff;
+}
+
+/* ── Generic btn ────────────────────────────── */
+.btn {
+    display: inline-block;
+    border-radius: 8px;
+    padding: 10px 22px;
+    background-color: #1e293b;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    transition: background-color 0.2s;
+}
+.btn:hover {
+    background-color: #3b82f6;
+}
+
+/* ── Admin panel (admin.php) ────────────────── */
+.admin-panel {
+    background: #0f172a;
+    color: #fff;
+    min-height: 100vh;
+    padding: 0;
+    position: relative;
+}
+
+.admin-title {
+    background: #1e40af;
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: center;
+    padding: 22px 0;
+}
+
+.admin-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+    margin-top: 52px;
+    padding: 0 20px;
+}
+
+.admin-link {
+    background: #1e293b;
+    color: #e2e8f0;
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    padding: 15px 40px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    border: 1.5px solid #334155;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.admin-link:hover {
+    background: #3b82f6;
+    color: #fff;
+    border-color: #3b82f6;
+}

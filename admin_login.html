@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login — WHOLESALER</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 44px 40px;
+            width: 100%;
+            max-width: 420px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+        }
+        .brand {
+            text-align: center;
+            font-size: 22px;
+            font-weight: 900;
+            color: #1e293b;
+            letter-spacing: 2px;
+            margin-bottom: 4px;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 12px;
+            font-weight: 600;
+            color: #94a3b8;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 34px;
+        }
+        label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #374151;
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            margin-bottom: 7px;
+        }
+        input[type=text],
+        input[type=password] {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #1e293b;
+            outline: none;
+            transition: border-color .2s;
+            margin-bottom: 20px;
+            background: #f8fafc;
+        }
+        input:focus {
+            border-color: #3b82f6;
+            background: #fff;
+        }
+        button[type=submit] {
+            width: 100%;
+            padding: 13px;
+            background: #1d4ed8;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            letter-spacing: .3px;
+            transition: background .2s;
+            margin-top: 4px;
+        }
+        button[type=submit]:hover { background: #1e40af; }
+        .back {
+            text-align: center;
+            margin-top: 22px;
+            font-size: 13px;
+            color: #64748b;
+        }
+        .back a { color: #3b82f6; text-decoration: none; font-weight: 600; }
+        .back a:hover { text-decoration: underline; }
+        .error-msg { background:#fee2e2; color:#dc2626; border-radius:8px; padding:10px 14px; font-size:13px; font-weight:600; margin-bottom:20px; text-align:center; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="brand">WHOLESALER</div>
+        <div class="subtitle">Admin Portal</div>
+
+        <script>if(new URLSearchParams(location.search).get('error')){document.write('<div class="error-msg">Invalid username or password.</div>');}</script>
+        <form action="admin_login.php" method="POST">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder="Enter admin username" required>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="Enter password" required>
+
+            <button type="submit">Sign In</button>
+        </form>
+
+        <div class="back"><a href="home.html">← Back to Store</a></div>
+    </div>
+
+</body>
+</html>
